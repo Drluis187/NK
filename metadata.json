@@ -1,0 +1,6 @@
+{
+  "name": "CreceBien — Evaluador de Crecimiento Infantil OMS",
+  "description": "Evaluación amigable de talla para la edad y estado nutricional infantil basada en las curvas de la OMS, con recomendaciones de alimentación, actividad física y seguimiento pediátrico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
